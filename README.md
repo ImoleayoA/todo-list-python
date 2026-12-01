@@ -69,7 +69,7 @@ python3 --version
 Clone the repository:
 
 ```bash
-git clone https://github.com/Imoleayo98/todo-list-python.git
+git clone https://github.com/ImoleayoA/todo-list-python.git
 ```
 
 Move into the project directory:
